@@ -1,4 +1,4 @@
-
+```
 spring:
   config:
     activate:
@@ -46,3 +46,4 @@ cloud:
       auto: false
     s3:
       bucket: -
+```
